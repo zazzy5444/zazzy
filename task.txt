@@ -1,0 +1,5 @@
+Practice Task
+- Create a Git branch
+- Add a file
+- Commit changes
+- Open a pull request
